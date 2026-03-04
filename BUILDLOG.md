@@ -7,6 +7,9 @@
 - **Submitted:** 2026-02-28 01:02 UTC
 - **Total time:** 0h 02m
 
+- **Model:** openai-codex/gpt-5.3-codex (retroactive attribution)
+- **Reasoning:** unknown (not logged at build time)
+- **Model Source:** ~/.openclaw/agents/main/sessions
 ## Log
 
 | Time (UTC) | Step |
